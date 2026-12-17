@@ -1,0 +1,11 @@
+service zToolD /system/bin/zToolD
+    class main
+    disabled
+    oneshot
+    user root
+    group root
+    # KernelSU-Next uses the su domain; the source patch targeted Magisk.
+    seclabel u:r:su:s0
+
+on property:ril.CompleteMsg=OK
+    start zToolD

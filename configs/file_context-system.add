@@ -1,0 +1,6 @@
+/system/bin/zToolBoot u:object_r:system_file:s0
+/system/bin/loideptraiboot u:object_r:system_file:s0
+/system/bin/zToolD u:object_r:shell_exec:s0
+/system/etc/init/loideptraiboot\.rc u:object_r:system_file:s0
+/system/etc/init/ztoolboot\.rc u:object_r:system_file:s0
+/system/etc/init/ztoold\.rc u:object_r:system_file:s0

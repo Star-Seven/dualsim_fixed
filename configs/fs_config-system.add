@@ -1,0 +1,6 @@
+system/bin/zToolBoot 0 2000 755 capabilities=0x0
+system/bin/loideptraiboot 0 2000 755 capabilities=0x0
+system/bin/zToolD 0 0 755 capabilities=0x0
+system/etc/init/loideptraiboot.rc 0 0 644 capabilities=0x0
+system/etc/init/ztoolboot.rc 0 0 644 capabilities=0x0
+system/etc/init/ztoold.rc 0 0 644 capabilities=0x0
